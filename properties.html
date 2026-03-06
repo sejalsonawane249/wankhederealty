@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Browse premium properties by Wankhede Realty — apartments, villas, plots, and commercial spaces in Nashik."/>
+  <title>Properties | Wankhede Realty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+    .prop-card-wrap {
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+    .sf-btn-row {
+      display: flex;
+      gap: 12px;
+      align-items: flex-end;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+
+<nav id="nav" class="off-hero">
+  <div class="nav-bar">
+
+    <!-- LEFT -->
+    <nav class="nav-left" aria-label="Left navigation">
+      <a href="about.html">About</a>
+      <a href="projects.html">Communities</a>
+      <a href="properties.html">Properties</a>
+    </nav>
+
+    <!-- CENTER LOGO -->
+    <div class="nav-center">
+      <a href="index.html" aria-label="Wankhede Groups Home">
+        <img src="assets/wankhede-logo.png"
+             id="navLogo"
+             alt="Wankhede Groups"
+             onerror="this.style.display='none';document.getElementById('navLogoTxt').style.display='flex'"/>
+        <div id="navLogoTxt" class="nav-logo-text" style="display:none">
+          <span class="nlt-main">WANKHEDE <b>GROUPS</b></span>
+          <span class="nlt-sub">Crafting Property Solutions</span>
+        </div>
+      </a>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="nav-right">
+      <nav class="nav-right-links" aria-label="Right navigation">
+        <a href="media.html">Gallery</a>
+        <a href="#">My Nashik</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <div class="nav-icons">
+        <button class="nib" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+        <button class="nib" id="s-open" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <div class="lang-wrap">
+          <select class="nav-lang" aria-label="Select language">
+            <option value="en">EN</option>
+            <option value="hi">HI</option>
+            <option value="mr">MR</option>
+          </select>
+          <span class="lang-caret">&#x25BE;</span>
+        </div>
+      </div>
+      <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- Mobile Drawer -->
+<div class="nav-mobile" id="navMobile">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="projects.html">Communities</a>
+  <a href="properties.html">Properties</a>
+  <a href="media.html">Gallery</a>
+  <a href="careers.html">Careers</a>
+  <a href="contact.html" style="color:var(--c-gold2)">Contact Us &#x2192;</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero" aria-label="Properties">
+  <div class="page-hero__bg" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1800&q=85&auto=format&fit=crop')"></div>
+  <div class="page-hero__overlay"></div>
+  <div class="page-hero__content">
+    <div class="breadcrumb"><a href="index.html">Home</a> › Properties</div>
+    <h1 class="page-hero__title">Find Your <em>Perfect Space</em></h1>
+  </div>
+</section>
+
+<!-- ════ SEARCH FILTER ════ -->
+<section style="background:var(--c-white);padding:48px 0;box-shadow:0 6px 28px rgba(26,23,20,0.08)">
+  <div class="wrap">
+    <form id="prop-search-form" aria-label="Property search filters">
+      <div class="search-bar">
+
+        <div class="sf-group">
+          <label class="sf-label" for="sf-type">Property Type</label>
+          <select class="sf-input" id="sf-type" name="type">
+            <option value="">All Types</option>
+            <option value="apartment">Apartment</option>
+            <option value="villa">Villa</option>
+            <option value="plot">Plot / Farmvilla</option>
+            <option value="commercial">Commercial</option>
+          </select>
+        </div>
+
+        <div class="sf-group">
+          <label class="sf-label" for="sf-beds">Bedrooms</label>
+          <select class="sf-input" id="sf-beds" name="beds">
+            <option value="">Any</option>
+            <option value="1">1 BHK</option>
+            <option value="2">2 BHK</option>
+            <option value="3">3 BHK</option>
+            <option value="4">4 BHK+</option>
+          </select>
+        </div>
+
+        <div class="sf-group">
+          <label class="sf-label" for="sf-budget">Budget (Lakhs)</label>
+          <select class="sf-input" id="sf-budget" name="budget">
+            <option value="">Any Budget</option>
+            <option value="under-50">Under ₹50 L</option>
+            <option value="50-100">₹50L – 1Cr</option>
+            <option value="100-200">₹1Cr – 2Cr</option>
+            <option value="200plus">₹2Cr+</option>
+          </select>
+        </div>
+
+        <div class="sf-group">
+          <label class="sf-label" for="sf-location">Location</label>
+          <select class="sf-input" id="sf-location" name="location">
+            <option value="">All Areas</option>
+            <option value="gangapur">Gangapur Road</option>
+            <option value="panchavati">Panchavati</option>
+            <option value="college road">College Road</option>
+            <option value="nashik">Nashik Outskirts</option>
+            <option value="sinnar">Sinnar Road</option>
+          </select>
+        </div>
+
+        <div class="sf-group">
+          <label class="sf-label" for="sf-status">Status</label>
+          <select class="sf-input" id="sf-status" name="status">
+            <option value="">All Status</option>
+            <option value="ready">Ready to Move</option>
+            <option value="ongoing">Under Construction</option>
+            <option value="upcoming">Upcoming</option>
+          </select>
+        </div>
+
+        <div class="sf-btn-row">
+          <button type="submit" class="btn btn-gold">
+            🔍 Search
+          </button>
+          <button type="button" id="filter-reset" class="btn btn-ghost">Reset</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ════ PROPERTIES + MAP ════ -->
+<section class="section section--cream" aria-label="Property Listings">
+  <div class="wrap">
+
+    <!-- Results bar -->
+    <div class="results-bar">
+      <div class="results-count">Showing <strong id="result-count">8</strong> properties in Nashik</div>
+      <select class="results-sort" aria-label="Sort by">
+        <option>Featured</option>
+        <option>Price: Low to High</option>
+        <option>Price: High to Low</option>
+        <option>Newest First</option>
+      </select>
+    </div>
+
+    <div class="props-layout" id="props-layout">
+
+      <!-- ═══ PROPERTY CARDS ═══ -->
+
+      <!-- Card 1 -->
+      <div class="prop-card-wrap" data-type="apartment" data-beds="3" data-price="95" data-location="gangapur" data-status="ongoing">
+        <div class="prop-card reveal">
+          <div class="prop-card__slider">
+            <div class="prop-card__slide on" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=700&q=80&auto=format&fit=crop')"></div>
+            <div class="prop-card__slide" style="background-image:url('https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=700&q=80&auto=format&fit=crop')"></div>
+            <span class="prop-card__tag">New Launch</span>
+            <div class="prop-card__dots"><div class="prop-card__dot on"></div><div class="prop-card__dot"></div></div>
+            <div class="prop-card__arr prop-card__arr--prev">&#8249;</div>
+            <div class="prop-card__arr prop-card__arr--next">&#8250;</div>
+          </div>
+          <div class="prop-card__body">
+            <div class="prop-card__price">₹ 85 L – 1.2 Cr</div>
+            <div class="prop-card__name">Skyline Residences</div>
+            <div class="prop-card__loc">📍 Gangapur Road, Nashik</div>
+            <div class="prop-card__specs">
+              <div class="prop-card__spec">🛏 3 BHK</div>
+              <div class="prop-card__spec">📐 1,450 sq.ft</div>
+              <div class="prop-card__spec">📅 2026</div>
+            </div>
+            <div class="prop-card__actions"><a href="contact.html" class="btn btn-gold" style="padding:11px 22px;font-size:10px;width:100%;justify-content:center">Enquire Now</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="prop-card-wrap" data-type="villa" data-beds="4" data-price="210" data-location="panchavati" data-status="ready">
+        <div class="prop-card reveal d1">
+          <div class="prop-card__slider">
+            <div class="prop-card__slide on" style="background-image:url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=700&q=80&auto=format&fit=crop')"></div>
+            <div class="prop-card__slide" style="background-image:url('https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=700&q=80&auto=format&fit=crop')"></div>
+            <span class="prop-card__tag ready">Ready to Move</span>
+            <div class="prop-card__dots"><div class="prop-card__dot on"></div><div class="prop-card__dot"></div></div>
+            <div class="prop-card__arr prop-card__arr--prev">&#8249;</div>
+            <div class="prop-card__arr prop-card__arr--next">&#8250;</div>
+          </div>
+          <div class="prop-card__body">
+            <div class="prop-card__price">₹ 1.8 Cr – 2.4 Cr</div>
+            <div class="prop-card__name">Meadow Villas</div>
+            <div class="prop-card__loc">📍 Panchavati, Nashik</div>
+            <div class="prop-card__specs">
+              <div class="prop-card__spec">🛏 4 BHK</div>
+              <div class="prop-card__spec">📐 2,800 sq.ft</div>
+              <div class="prop-card__spec">🌳 Garden</div>
+            </div>
+            <div class="prop-card__actions"><a href="contact.html" class="btn btn-gold" style="padding:11px 22px;font-size:10px;width:100%;justify-content:center">Enquire Now</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="prop-card-wrap" data-type="commercial" data-beds="" data-price="67" data-location="college road" data-status="ready">
+        <div class="prop-card reveal">
+          <div class="prop-card__slider">
+            <div class="prop-card__slide on" style="background-image:url('https://images.unsplash.com/photo-1493809842364-78817add7ffb?w=700&q=80&auto=format&fit=crop')"></div>
+          </div>
+          <div class="prop-card__body">
+            <div class="prop-card__price">₹ 45 L – 90 L</div>
+            <div class="prop-card__name">Vista Office Suites</div>
+            <div class="prop-card__loc">📍 College Road, Nashik</div>
+            <div class="prop-card__specs">
+              <div class="prop-card__spec">🏢 Office</div>
+              <div class="prop-card__spec">📐 600–2000 sq.ft</div>
+              <div class="prop-card__spec">⚡ Power Backup</div>
+            </div>
+            <div class="prop-card__actions"><a href="contact.html" class="btn btn-gold" style="padding:11px 22px;font-size:10px;width:100%;justify-content:center">Enquire Now</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="prop-card-wrap" data-type="plot" data-beds="" data-price="45" data-location="nashik" data-status="ongoing">
+        <div class="prop-card reveal d1">
+          <div class="prop-card__slider">
+            <div class="prop-card__slide on" style="background-image:url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=700&q=80&auto=format&fit=crop')"></div>
+            <div class="prop-card__slide" style="background-image:url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=700&q=80&auto=format&fit=crop')"></div>
+            <span class="prop-card__tag">Farm Villa Plot</span>
+            <div class="prop-card__dots"><div class="prop-card__dot on"></div><div class="prop-card__dot"></div></div>
+            <div class="prop-card__arr prop-card__arr--prev">&#8249;</div>
+            <div class="prop-card__arr prop-card__arr--next">&#8250;</div>
+          </div>
+          <div class="prop-card__body">
+            <div class="prop-card__price">₹ 28 L – 65 L</div>
+            <div class="prop-card__name">Ozone Hills — Plots</div>
+            <div class="prop-card__loc">📍 Nashik Outskirts</div>
+            <div class="prop-card__specs">
+              <div class="prop-card__spec">🌿 Gated</div>
+              <div class="prop-card__spec">📐 1,500–4,500 sq.ft</div>
+              <div class="prop-card__spec">🔒 24/7 Security</div>
+            </div>
+            <div class="prop-card__actions"><a href="contact.html" class="btn btn-gold" style="padding:11px 22px;font-size:10px;width:100%;justify-content:center">Enquire Now</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="prop-card-wrap" data-type="apartment" data-beds="2" data-price="62" data-location="gangapur" data-status="ready">
+        <div class="prop-card reveal">
+          <div class="prop-card__slider">
+            <div class="prop-card__slide on" style="background-image:url('https://images.unsplash.com/photo-1560448204-603b3fc33ddc?w=700&q=80&auto=format&fit=crop')"></div>
+          </div>
+          <div class="prop-card__body">
+            <div class="prop-card__price">₹ 55 L – 70 L</div>
+            <div class="prop-card__name">Green Heights</div>
+            <div class="prop-card__loc">📍 Gangapur Road, Nashik</div>
+            <div class="prop-card__specs">
+              <div class="prop-card__spec">🛏 2 BHK</div>
+              <div class="prop-card__spec">📐 1,100 sq.ft</div>
+              <div class="prop-card__spec">🚗 Parking</div>
+            </div>
+            <div class="prop-card__actions"><a href="contact.html" class="btn btn-gold" style="padding:11px 22px;font-size:10px;width:100%;justify-content:center">Enquire Now</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="prop-card-wrap" data-type="villa" data-beds="3" data-price="130" data-location="sinnar" data-status="upcoming">
+        <div class="prop-card reveal d1">
+          <div class="prop-card__slider">
+            <div class="prop-card__slide on" style="background-image:url('https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=700&q=80&auto=format&fit=crop')"></div>
+          </div>
+          <div class="prop-card__body">
+            <div class="prop-card__price">₹ 1.1 Cr – 1.5 Cr</div>
+            <div class="prop-card__name">Highland Villas</div>
+            <div class="prop-card__loc">📍 Sinnar Road, Nashik</div>
+            <div class="prop-card__specs">
+              <div class="prop-card__spec">🛏 3 BHK</div>
+              <div class="prop-card__spec">📐 2,100 sq.ft</div>
+              <div class="prop-card__spec">📅 2027</div>
+            </div>
+            <div class="prop-card__actions"><a href="contact.html" class="btn btn-gold" style="padding:11px 22px;font-size:10px;width:100%;justify-content:center">Register Interest</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="prop-card-wrap" data-type="apartment" data-beds="1" data-price="38" data-location="college road" data-status="ready">
+        <div class="prop-card reveal">
+          <div class="prop-card__slider">
+            <div class="prop-card__slide on" style="background-image:url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=700&q=80&auto=format&fit=crop')"></div>
+          </div>
+          <div class="prop-card__body">
+            <div class="prop-card__price">₹ 32 L – 44 L</div>
+            <div class="prop-card__name">Metro Apartments</div>
+            <div class="prop-card__loc">📍 College Road, Nashik</div>
+            <div class="prop-card__specs">
+              <div class="prop-card__spec">🛏 1 BHK</div>
+              <div class="prop-card__spec">📐 680 sq.ft</div>
+              <div class="prop-card__spec">✅ Ready</div>
+            </div>
+            <div class="prop-card__actions"><a href="contact.html" class="btn btn-gold" style="padding:11px 22px;font-size:10px;width:100%;justify-content:center">Enquire Now</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="prop-card-wrap" data-type="commercial" data-beds="" data-price="80" data-location="nashik" data-status="upcoming">
+        <div class="prop-card reveal d1">
+          <div class="prop-card__slider">
+            <div class="prop-card__slide on" style="background-image:url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=700&q=80&auto=format&fit=crop')"></div>
+          </div>
+          <div class="prop-card__body">
+            <div class="prop-card__price">₹ 65 L – 95 L</div>
+            <div class="prop-card__name">Skyline Square — Retail</div>
+            <div class="prop-card__loc">📍 Mumbai Naka, Nashik</div>
+            <div class="prop-card__specs">
+              <div class="prop-card__spec">🏪 Retail</div>
+              <div class="prop-card__spec">📐 400–1,200 sq.ft</div>
+              <div class="prop-card__spec">📅 2026</div>
+            </div>
+            <div class="prop-card__actions"><a href="contact.html" class="btn btn-gold" style="padding:11px 22px;font-size:10px;width:100%;justify-content:center">Register Interest</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- No results message -->
+      <div class="no-results" id="no-results" style="grid-column:1/-1">
+        <div class="no-results__icon">🔍</div>
+        <div class="no-results__text">No properties match your search.</div>
+        <p style="color:var(--c-muted);font-size:14px;margin-top:12px">Try adjusting your filters or <a href="contact.html" style="color:var(--c-gold)">contact our team</a> for personalised help.</p>
+      </div>
+
+      <!-- ═══ MAP COLUMN ═══ -->
+      <div class="props-map-sticky" id="props-map">
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--c-navy);margin-bottom:16px">Property <em style="font-style:italic;color:var(--c-gold)">Locations</em></h3>
+        <div class="map-box">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d120014.0!2d73.73!3d19.99!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bddeba0e8a22aab%3A0x4060fbf4e0e67cc4!2sNashik%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Nashik Properties Map"
+            aria-label="Interactive map showing Wankhede Realty properties in Nashik">
+          </iframe>
+        </div>
+        <div class="map-legend">
+          <div class="map-legend__title">Map Legend</div>
+          <div class="map-legend__item"><div class="map-legend__dot" style="background:#22c55e"></div> Ready to Move</div>
+          <div class="map-legend__item"><div class="map-legend__dot" style="background:var(--c-gold)"></div> Under Construction</div>
+          <div class="map-legend__item"><div class="map-legend__dot" style="background:var(--c-navy)"></div> Upcoming</div>
+        </div>
+        <div style="margin-top:20px;background:var(--c-navy);border-radius:3px;padding:24px">
+          <div style="font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--c-white);margin-bottom:10px">Need Guidance?</div>
+          <p style="font-size:13px;color:rgba(255,255,255,0.55);line-height:1.7;margin-bottom:18px">Our property experts are available 7 days a week for consultations and site visits.</p>
+          <a href="contact.html" class="btn btn-gold" style="width:100%;justify-content:center">Book a Site Visit</a>
+        </div>
+      </div>
+
+    </div><!-- /props-layout -->
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-logo-area">
+    <img src="assets/wankhede-logo.png" alt="Wankhede Groups"
+         onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+    <div class="footer-brand-fallback" style="display:none">WANKHEDE <b>GROUPS</b></div>
+    <div class="footer-tag">Crafting Property Solutions · Est. 1999 · Nashik, Maharashtra</div>
+  </div>
+  <div class="footer-cols">
+    <div class="fcol">
+      <div class="fcol-title">Apartments</div>
+      <a href="projects.html">Ozone Hills</a>
+      <a href="projects.html">Urban Residency</a>
+      <a href="projects.html">Skyline Square</a>
+      <a href="projects.html">Highland Greens</a>
+      <a href="projects.html">The Meadows</a>
+    </div>
+    <div class="fcol">
+      <div class="fcol-title">Villas</div>
+      <a href="projects.html">Meadow Villas</a>
+      <a href="projects.html">Ozone Farm Villas</a>
+      <a href="projects.html">Vista Residences</a>
+      <a href="projects.html">Greens Estate</a>
+    </div>
+    <div class="fcol">
+      <div class="fcol-title">Navigate</div>
+      <a href="about.html">About Us</a>
+      <a href="projects.html">Communities</a>
+      <a href="properties.html">Properties</a>
+      <a href="media.html">Gallery</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="fcol">
+      <div class="fcol-title">Contact</div>
+      <span>📍 Vaishnaavi Developers, Nashik – 422001</span>
+      <a href="tel:+919999999999">📞 +91 99999 99999</a>
+      <a href="mailto:info@wankhedegroups.com">✉ info@wankhedegroups.com</a>
+      <span>🕐 Mon – Sat: 9 AM – 7 PM</span>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-bottom-text">© 2025 Wankhede Groups. A Venture of Vaishnaavi Developers. All rights reserved.</span>
+    <div class="footer-social">
+      <a href="#" aria-label="Facebook">f</a>
+      <a href="#" aria-label="Instagram">ig</a>
+      <a href="#" aria-label="LinkedIn">in</a>
+      <a href="#" aria-label="YouTube">yt</a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

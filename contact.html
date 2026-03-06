@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Contact Wankhede Realty — get in touch with our property experts in Nashik."/>
+  <title>Contact Us | Wankhede Realty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+    .quick-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-bottom:80px}
+    .qc{background:var(--c-white);border-radius:3px;padding:36px 24px;text-align:center;box-shadow:var(--shadow-sm);border-top:3px solid transparent;transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+    .qc:hover{transform:translateY(-6px);border-top-color:var(--c-gold);box-shadow:var(--shadow-md)}
+    .qc__icon{font-size:30px;margin-bottom:14px}
+    .qc__lbl{font-size:9.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--c-gold);margin-bottom:10px}
+    .qc__val{font-size:13.5px;font-weight:500;color:var(--c-navy);line-height:1.65}
+    .qc__val a{color:inherit;transition:color .3s ease}.qc__val a:hover{color:var(--c-gold)}
+    @media(max-width:900px){.quick-cards{grid-template-columns:1fr 1fr}}
+    @media(max-width:500px){.quick-cards{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<nav id="nav" class="off-hero">
+  <div class="nav-bar">
+
+    <!-- LEFT -->
+    <nav class="nav-left" aria-label="Left navigation">
+      <a href="about.html">About</a>
+      <a href="projects.html">Communities</a>
+      <a href="properties.html">Properties</a>
+    </nav>
+
+    <!-- CENTER LOGO -->
+    <div class="nav-center">
+      <a href="index.html" aria-label="Wankhede Groups Home">
+        <img src="assets/wankhede-logo.png"
+             id="navLogo"
+             alt="Wankhede Groups"
+             onerror="this.style.display='none';document.getElementById('navLogoTxt').style.display='flex'"/>
+        <div id="navLogoTxt" class="nav-logo-text" style="display:none">
+          <span class="nlt-main">WANKHEDE <b>GROUPS</b></span>
+          <span class="nlt-sub">Crafting Property Solutions</span>
+        </div>
+      </a>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="nav-right">
+      <nav class="nav-right-links" aria-label="Right navigation">
+        <a href="media.html">Gallery</a>
+        <a href="#">My Nashik</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <div class="nav-icons">
+        <button class="nib" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+        <button class="nib" id="s-open" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <div class="lang-wrap">
+          <select class="nav-lang" aria-label="Select language">
+            <option value="en">EN</option>
+            <option value="hi">HI</option>
+            <option value="mr">MR</option>
+          </select>
+          <span class="lang-caret">&#x25BE;</span>
+        </div>
+      </div>
+      <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- Mobile Drawer -->
+<div class="nav-mobile" id="navMobile">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="projects.html">Communities</a>
+  <a href="properties.html">Properties</a>
+  <a href="media.html">Gallery</a>
+  <a href="careers.html">Careers</a>
+  <a href="contact.html" style="color:var(--c-gold2)">Contact Us &#x2192;</a>
+</div>
+
+<section class="page-hero"><div class="page-hero__bg" style="background-image:url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1800&q=85&auto=format&fit=crop')"></div><div class="page-hero__overlay"></div><div class="page-hero__content"><div class="breadcrumb"><a href="index.html">Home</a> › Contact</div><h1 class="page-hero__title">Get in <em>Touch</em></h1></div></section>
+
+<section class="section section--cream">
+  <div class="wrap">
+    <div class="quick-cards">
+      <div class="qc reveal"><div class="qc__icon">📍</div><div class="qc__lbl">Head Office</div><div class="qc__val">Vaishnaavi Developers<br/>Nashik – 422001, Maharashtra</div></div>
+      <div class="qc reveal d1"><div class="qc__icon">📞</div><div class="qc__lbl">Phone</div><div class="qc__val"><a href="tel:+919999999999">+91 99999 99999</a><br/><a href="tel:+912532222222">+91 253 222 2222</a></div></div>
+      <div class="qc reveal d2"><div class="qc__icon">✉</div><div class="qc__lbl">Email</div><div class="qc__val"><a href="mailto:info@wankhederealty.com">info@wankhederealty.com</a><br/><a href="mailto:sales@wankhederealty.com">sales@wankhederealty.com</a></div></div>
+      <div class="qc reveal d3"><div class="qc__icon">🕐</div><div class="qc__lbl">Hours</div><div class="qc__val">Mon–Sat: 9 AM – 7 PM<br/>Sunday: 10 AM – 4 PM</div></div>
+    </div>
+
+    <div class="contact-layout">
+      <div class="reveal-l">
+        <div class="t-eyebrow">Let's Connect</div>
+        <h2 class="t-display t-display--lg" style="margin-top:18px">We're Here to <em>Help You</em></h2>
+        <div class="t-line"></div>
+        <p class="t-body mb-40">Whether you're looking for your first home, an investment property, a commercial space, or a farm villa plot — our experienced advisors are ready to guide you every step of the way.</p>
+        <div class="contact-info">
+          <div class="cinfo-item"><div class="cinfo-icon">📍</div><div><div class="cinfo-label">Head Office</div><div class="cinfo-val">Vaishnaavi Developers<br/>Nashik – 422001, Maharashtra, India</div></div></div>
+          <div class="cinfo-item"><div class="cinfo-icon">📞</div><div><div class="cinfo-label">Sales Helpline</div><div class="cinfo-val"><a href="tel:+919999999999">+91 99999 99999</a></div></div></div>
+          <div class="cinfo-item"><div class="cinfo-icon">✉</div><div><div class="cinfo-label">General Enquiries</div><div class="cinfo-val"><a href="mailto:info@wankhederealty.com">info@wankhederealty.com</a></div></div></div>
+          <div style="background:var(--c-gold);padding:28px 32px;border-radius:3px;margin-top:8px">
+            <div style="font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--c-white);margin-bottom:10px">Book a Site Visit</div>
+            <p style="font-size:13px;color:rgba(255,255,255,0.8);margin-bottom:16px;line-height:1.75">Experience our projects first-hand. Our experts will personally guide you through your chosen site.</p>
+            <a href="tel:+919999999999" style="display:inline-flex;align-items:center;gap:8px;background:var(--c-white);color:var(--c-gold);font-weight:700;font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:12px 24px;border-radius:2px">📞 Call to Schedule</a>
+          </div>
+        </div>
+      </div>
+
+      <form class="cf reveal-r" id="contact-form">
+        <div class="t-eyebrow">Send Us a Message</div>
+        <h3 class="t-display t-display--md" style="margin-top:14px;margin-bottom:32px">We'll Respond Within <em>24 Hours</em></h3>
+        <div class="cf-row"><div class="cf-group"><label class="cf-label">First Name *</label><input class="cf-input" type="text" placeholder="Your first name" required/></div><div class="cf-group"><label class="cf-label">Last Name *</label><input class="cf-input" type="text" placeholder="Your last name" required/></div></div>
+        <div class="cf-row"><div class="cf-group"><label class="cf-label">Email *</label><input class="cf-input" type="email" placeholder="you@email.com" required/></div><div class="cf-group"><label class="cf-label">Phone</label><input class="cf-input" type="tel" placeholder="+91 XXXXX XXXXX"/></div></div>
+        <div class="cf-group"><label class="cf-label">I'm Interested In</label><select class="cf-input"><option value="">Select an option</option><option>Residential Apartment</option><option>Independent Villa</option><option>Residential Plot</option><option>Farm Villa Plot</option><option>Commercial Space</option><option>Investment Advice</option><option>General Enquiry</option></select></div>
+        <div class="cf-group"><label class="cf-label">Budget Range</label><select class="cf-input"><option value="">Select budget</option><option>Under ₹50 Lakhs</option><option>₹50L – ₹1 Crore</option><option>₹1Cr – ₹2 Crore</option><option>₹2Cr+</option></select></div>
+        <div class="cf-group"><label class="cf-label">Your Message *</label><textarea class="cf-input" rows="5" placeholder="Tell us what you're looking for..." required></textarea></div>
+        <button type="submit" class="btn btn-gold">Send Message <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <p style="font-size:11px;color:var(--c-muted);margin-top:12px">By submitting, you agree to our Privacy Policy. We never share your information.</p>
+      </form>
+    </div>
+
+    <div style="margin-top:80px">
+      <h2 class="t-display t-display--md reveal mb-32">Find Our <em>Office</em></h2>
+      <div class="map-embed reveal">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d120014.08!2d73.73!3d19.99!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bddeba0e8a22aab%3A0x4060fbf4e0e67cc4!2sNashik%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Wankhede Realty Office Location"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-logo-area">
+    <img src="assets/wankhede-logo.png" alt="Wankhede Groups"
+         onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+    <div class="footer-brand-fallback" style="display:none">WANKHEDE <b>GROUPS</b></div>
+    <div class="footer-tag">Crafting Property Solutions · Est. 1999 · Nashik, Maharashtra</div>
+  </div>
+  <div class="footer-cols">
+    <div class="fcol">
+      <div class="fcol-title">Apartments</div>
+      <a href="projects.html">Ozone Hills</a>
+      <a href="projects.html">Urban Residency</a>
+      <a href="projects.html">Skyline Square</a>
+      <a href="projects.html">Highland Greens</a>
+      <a href="projects.html">The Meadows</a>
+    </div>
+    <div class="fcol">
+      <div class="fcol-title">Villas</div>
+      <a href="projects.html">Meadow Villas</a>
+      <a href="projects.html">Ozone Farm Villas</a>
+      <a href="projects.html">Vista Residences</a>
+      <a href="projects.html">Greens Estate</a>
+    </div>
+    <div class="fcol">
+      <div class="fcol-title">Navigate</div>
+      <a href="about.html">About Us</a>
+      <a href="projects.html">Communities</a>
+      <a href="properties.html">Properties</a>
+      <a href="media.html">Gallery</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="fcol">
+      <div class="fcol-title">Contact</div>
+      <span>📍 Vaishnaavi Developers, Nashik – 422001</span>
+      <a href="tel:+919999999999">📞 +91 99999 99999</a>
+      <a href="mailto:info@wankhedegroups.com">✉ info@wankhedegroups.com</a>
+      <span>🕐 Mon – Sat: 9 AM – 7 PM</span>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-bottom-text">© 2025 Wankhede Groups. A Venture of Vaishnaavi Developers. All rights reserved.</span>
+    <div class="footer-social">
+      <a href="#" aria-label="Facebook">f</a>
+      <a href="#" aria-label="Instagram">ig</a>
+      <a href="#" aria-label="LinkedIn">in</a>
+      <a href="#" aria-label="YouTube">yt</a>
+    </div>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+</body></html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Wankhede Realty Media Center — news, press releases, project updates, and market insights."/>
+  <title>Media Center | Wankhede Realty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+    .media-layout{display:grid;grid-template-columns:1fr 340px;gap:60px;align-items:start}
+    .news-feat{background:var(--c-white);border-radius:3px;overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .4s ease,box-shadow .4s ease}
+    .news-feat:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+    .news-feat__img{height:380px;overflow:hidden;position:relative}
+    .news-feat__img img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+    .news-feat:hover .news-feat__img img{transform:scale(1.04)}
+    .news-feat__cat{position:absolute;bottom:24px;left:24px;background:var(--c-gold);color:var(--c-navy);padding:6px 16px;font-size:9.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;border-radius:2px}
+    .news-feat__body{padding:36px}
+    .news-feat__title{font-family:'Cormorant Garamond',serif;font-size:28px;color:var(--c-navy);line-height:1.3;margin-bottom:14px}
+    .news-feat__excerpt{font-size:14px;line-height:1.85;color:var(--c-muted);margin-bottom:18px}
+    .news-feat__meta{font-size:11px;color:var(--c-muted);display:flex;gap:18px}
+    .sidebar{position:sticky;top:calc(var(--nav-h) + 24px);display:flex;flex-direction:column;gap:28px}
+    .sb-widget{background:var(--c-white);border-radius:3px;padding:28px;box-shadow:var(--shadow-sm)}
+    .sb-title{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--c-navy);margin-bottom:18px;padding-bottom:10px;border-bottom:2px solid var(--c-gold)}
+    .sb-item{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--c-border-lt)}
+    .sb-item:last-child{border-bottom:none}
+    .sb-thumb{width:68px;height:56px;border-radius:2px;overflow:hidden;flex-shrink:0}
+    .sb-thumb img{width:100%;height:100%;object-fit:cover}
+    .sb-t{font-size:12.5px;font-weight:600;color:var(--c-navy);line-height:1.4;margin-bottom:3px}
+    .sb-d{font-size:10px;color:var(--c-muted)}
+    .tag-cloud{display:flex;flex-wrap:wrap;gap:8px}
+    .tag{padding:6px 14px;border:1px solid var(--c-border-lt);border-radius:2px;font-size:11px;color:var(--c-muted);cursor:pointer;transition:all .3s ease}
+    .tag:hover{border-color:var(--c-gold);color:var(--c-gold)}
+    .cat-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:40px}
+    .cat-tab{padding:9px 20px;border:1px solid var(--c-border-lt);background:transparent;font-family:'Jost',sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--c-muted);cursor:pointer;border-radius:2px;transition:all .3s ease}
+    .cat-tab:hover,.cat-tab.active{background:var(--c-gold);border-color:var(--c-gold);color:var(--c-navy)}
+    @media(max-width:1024px){.media-layout{grid-template-columns:1fr}.sidebar{position:static}}
+  </style>
+</head>
+<body>
+<nav id="nav" class="off-hero">
+  <div class="nav-bar">
+
+    <!-- LEFT -->
+    <nav class="nav-left" aria-label="Left navigation">
+      <a href="about.html">About</a>
+      <a href="projects.html">Communities</a>
+      <a href="properties.html">Properties</a>
+    </nav>
+
+    <!-- CENTER LOGO -->
+    <div class="nav-center">
+      <a href="index.html" aria-label="Wankhede Groups Home">
+        <img src="assets/wankhede-logo.png"
+             id="navLogo"
+             alt="Wankhede Groups"
+             onerror="this.style.display='none';document.getElementById('navLogoTxt').style.display='flex'"/>
+        <div id="navLogoTxt" class="nav-logo-text" style="display:none">
+          <span class="nlt-main">WANKHEDE <b>GROUPS</b></span>
+          <span class="nlt-sub">Crafting Property Solutions</span>
+        </div>
+      </a>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="nav-right">
+      <nav class="nav-right-links" aria-label="Right navigation">
+        <a href="media.html">Gallery</a>
+        <a href="#">My Nashik</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <div class="nav-icons">
+        <button class="nib" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+        <button class="nib" id="s-open" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <div class="lang-wrap">
+          <select class="nav-lang" aria-label="Select language">
+            <option value="en">EN</option>
+            <option value="hi">HI</option>
+            <option value="mr">MR</option>
+          </select>
+          <span class="lang-caret">&#x25BE;</span>
+        </div>
+      </div>
+      <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- Mobile Drawer -->
+<div class="nav-mobile" id="navMobile">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="projects.html">Communities</a>
+  <a href="properties.html">Properties</a>
+  <a href="media.html">Gallery</a>
+  <a href="careers.html">Careers</a>
+  <a href="contact.html" style="color:var(--c-gold2)">Contact Us &#x2192;</a>
+</div>
+
+<section class="page-hero"><div class="page-hero__bg" style="background-image:url('https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1800&q=85&auto=format&fit=crop')"></div><div class="page-hero__overlay"></div><div class="page-hero__content"><div class="breadcrumb"><a href="index.html">Home</a> › Media Center</div><h1 class="page-hero__title">Media <em>Center</em></h1></div></section>
+
+<section class="section section--cream">
+  <div class="wrap">
+    <div class="cat-tabs cat-tab-group">
+      <button class="cat-tab active">All</button><button class="cat-tab">Project Updates</button><button class="cat-tab">Press Releases</button><button class="cat-tab">Market Insights</button><button class="cat-tab">Recognition</button>
+    </div>
+    <div class="media-layout">
+      <div>
+        <div class="news-feat reveal" style="margin-bottom:32px">
+          <div class="news-feat__img"><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200&q=80&auto=format&fit=crop" alt="Ozone Hills Launch" loading="lazy"/><span class="news-feat__cat">Project Launch</span></div>
+          <div class="news-feat__body">
+            <h2 class="news-feat__title">Ozone Hills: Nashik's Most Ambitious Farm Villa Community Opens for Bookings</h2>
+            <p class="news-feat__excerpt">Wankhede Realty today announced the formal launch of Ozone Hills — a first-of-its-kind gated community farm villa plotting project offering 500+ premium plots in a fully secured, nature-centric environment. The project promises to redefine what luxury outdoor living looks like in Maharashtra...</p>
+            <div class="news-feat__meta"><span>📅 March 15, 2025</span><span>✍ Wankhede Realty</span><span>⏱ 6 min read</span></div>
+          </div>
+        </div>
+        <div class="news-grid">
+          <div class="news-card reveal"><div class="news-card__img"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"/></div><div class="news-card__body"><div class="news-card__cat">Recognition</div><h3 class="news-card__title">Wankhede Realty Wins Nashik's Best Developer 2024</h3><div class="news-card__meta"><span>Jan 2025</span></div></div></div>
+          <div class="news-card reveal d1"><div class="news-card__img"><img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"/></div><div class="news-card__body"><div class="news-card__cat">Market Insights</div><h3 class="news-card__title">Why Nashik Is the Next Big Real Estate Investment Destination</h3><div class="news-card__meta"><span>Dec 2024</span></div></div></div>
+          <div class="news-card reveal d2"><div class="news-card__img"><img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"/></div><div class="news-card__body"><div class="news-card__cat">Project Update</div><h3 class="news-card__title">Urban Residency Phase 3 — 200 Families Take Possession</h3><div class="news-card__meta"><span>Nov 2024</span></div></div></div>
+          <div class="news-card reveal"><div class="news-card__img"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"/></div><div class="news-card__body"><div class="news-card__cat">Press Release</div><h3 class="news-card__title">Wankhede Realty Expands Commercial Portfolio with Skyline Square</h3><div class="news-card__meta"><span>Oct 2024</span></div></div></div>
+          <div class="news-card reveal d1"><div class="news-card__img"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"/></div><div class="news-card__body"><div class="news-card__cat">Community</div><h3 class="news-card__title">Wankhede Realty Plants 5,000 Trees Under Green Nashik Initiative</h3><div class="news-card__meta"><span>Sep 2024</span></div></div></div>
+          <div class="news-card reveal d2"><div class="news-card__img"><img src="https://images.unsplash.com/photo-1464938050520-ef2270bb8ce8?w=700&q=80&auto=format&fit=crop" alt="" loading="lazy"/></div><div class="news-card__body"><div class="news-card__cat">Market Insights</div><h3 class="news-card__title">5 Reasons to Invest in Farm Villa Plots Near Nashik Right Now</h3><div class="news-card__meta"><span>Aug 2024</span></div></div></div>
+        </div>
+      </div>
+      <aside class="sidebar">
+        <div class="sb-widget reveal">
+          <div class="sb-title">Recent Posts</div>
+          <div class="sb-item"><div class="sb-thumb"><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=200&q=80&auto=format&fit=crop" alt="" loading="lazy"/></div><div><div class="sb-t">Ozone Hills Opens for Bookings</div><div class="sb-d">March 2025</div></div></div>
+          <div class="sb-item"><div class="sb-thumb"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=200&q=80&auto=format&fit=crop" alt="" loading="lazy"/></div><div><div class="sb-t">Best Developer Award 2024</div><div class="sb-d">Jan 2025</div></div></div>
+          <div class="sb-item"><div class="sb-thumb"><img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=200&q=80&auto=format&fit=crop" alt="" loading="lazy"/></div><div><div class="sb-t">Nashik Real Estate Market 2025</div><div class="sb-d">Dec 2024</div></div></div>
+        </div>
+        <div class="sb-widget reveal d1"><div class="sb-title">Topics</div><div class="tag-cloud"><span class="tag">Projects</span><span class="tag">Residential</span><span class="tag">Commercial</span><span class="tag">Plotting</span><span class="tag">Nashik</span><span class="tag">Farm Villas</span><span class="tag">Investment</span><span class="tag">Luxury</span><span class="tag">Awards</span><span class="tag">Market</span></div></div>
+        <div class="sb-widget reveal d2" style="background:var(--c-navy)">
+          <div style="font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--c-white);margin-bottom:10px">Stay Updated</div>
+          <p style="font-size:13px;color:rgba(255,255,255,0.55);margin-bottom:18px;line-height:1.7">Get the latest project launches and market updates in your inbox.</p>
+          <input type="email" placeholder="Your email address" style="width:100%;padding:12px 16px;border:1px solid rgba(255,255,255,0.15);background:rgba(255,255,255,0.06);color:var(--c-white);font-family:'Jost',sans-serif;font-size:13px;border-radius:2px;outline:none;margin-bottom:12px"/>
+          <button class="btn btn-gold" style="width:100%;justify-content:center">Subscribe</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="footer-logo-area">
+    <img src="assets/wankhede-logo.png" alt="Wankhede Groups"
+         onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+    <div class="footer-brand-fallback" style="display:none">WANKHEDE <b>GROUPS</b></div>
+    <div class="footer-tag">Crafting Property Solutions · Est. 1999 · Nashik, Maharashtra</div>
+  </div>
+  <div class="footer-cols">
+    <div class="fcol">
+      <div class="fcol-title">Apartments</div>
+      <a href="projects.html">Ozone Hills</a>
+      <a href="projects.html">Urban Residency</a>
+      <a href="projects.html">Skyline Square</a>
+      <a href="projects.html">Highland Greens</a>
+      <a href="projects.html">The Meadows</a>
+    </div>
+    <div class="fcol">
+      <div class="fcol-title">Villas</div>
+      <a href="projects.html">Meadow Villas</a>
+      <a href="projects.html">Ozone Farm Villas</a>
+      <a href="projects.html">Vista Residences</a>
+      <a href="projects.html">Greens Estate</a>
+    </div>
+    <div class="fcol">
+      <div class="fcol-title">Navigate</div>
+      <a href="about.html">About Us</a>
+      <a href="projects.html">Communities</a>
+      <a href="properties.html">Properties</a>
+      <a href="media.html">Gallery</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="fcol">
+      <div class="fcol-title">Contact</div>
+      <span>📍 Vaishnaavi Developers, Nashik – 422001</span>
+      <a href="tel:+919999999999">📞 +91 99999 99999</a>
+      <a href="mailto:info@wankhedegroups.com">✉ info@wankhedegroups.com</a>
+      <span>🕐 Mon – Sat: 9 AM – 7 PM</span>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-bottom-text">© 2025 Wankhede Groups. A Venture of Vaishnaavi Developers. All rights reserved.</span>
+    <div class="footer-social">
+      <a href="#" aria-label="Facebook">f</a>
+      <a href="#" aria-label="Instagram">ig</a>
+      <a href="#" aria-label="LinkedIn">in</a>
+      <a href="#" aria-label="YouTube">yt</a>
+    </div>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+</body></html>

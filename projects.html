@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Wankhede Realty Projects — signature residential, commercial, and plotting developments across Nashik."/>
+  <title>Projects | Wankhede Realty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/style.css"/>
+  <style>
+    [data-filter-item]{transition:opacity 0.4s ease,transform 0.4s ease;}
+  </style>
+</head>
+<body>
+<nav id="nav" class="off-hero">
+  <div class="nav-bar">
+
+    <!-- LEFT -->
+    <nav class="nav-left" aria-label="Left navigation">
+      <a href="about.html">About</a>
+      <a href="projects.html">Communities</a>
+      <a href="properties.html">Properties</a>
+    </nav>
+
+    <!-- CENTER LOGO -->
+    <div class="nav-center">
+      <a href="index.html" aria-label="Wankhede Groups Home">
+        <img src="assets/wankhede-logo.png"
+             id="navLogo"
+             alt="Wankhede Groups"
+             onerror="this.style.display='none';document.getElementById('navLogoTxt').style.display='flex'"/>
+        <div id="navLogoTxt" class="nav-logo-text" style="display:none">
+          <span class="nlt-main">WANKHEDE <b>GROUPS</b></span>
+          <span class="nlt-sub">Crafting Property Solutions</span>
+        </div>
+      </a>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="nav-right">
+      <nav class="nav-right-links" aria-label="Right navigation">
+        <a href="media.html">Gallery</a>
+        <a href="#">My Nashik</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <div class="nav-icons">
+        <button class="nib" aria-label="Wishlist">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </button>
+        <button class="nib" id="s-open" aria-label="Search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <div class="lang-wrap">
+          <select class="nav-lang" aria-label="Select language">
+            <option value="en">EN</option>
+            <option value="hi">HI</option>
+            <option value="mr">MR</option>
+          </select>
+          <span class="lang-caret">&#x25BE;</span>
+        </div>
+      </div>
+      <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- Mobile Drawer -->
+<div class="nav-mobile" id="navMobile">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="projects.html">Communities</a>
+  <a href="properties.html">Properties</a>
+  <a href="media.html">Gallery</a>
+  <a href="careers.html">Careers</a>
+  <a href="contact.html" style="color:var(--c-gold2)">Contact Us &#x2192;</a>
+</div>
+
+<section class="page-hero"><div class="page-hero__bg" style="background-image:url('https://images.unsplash.com/photo-1486325212027-8081e485255e?w=1800&q=85&auto=format&fit=crop')"></div><div class="page-hero__overlay"></div><div class="page-hero__content"><div class="breadcrumb"><a href="index.html">Home</a> › Projects</div><h1 class="page-hero__title">Signature <em>Developments</em></h1></div></section>
+<section class="section section--cream">
+  <div class="wrap">
+
+    <div class="sec-head sec-head--center">
+
+      <div class="t-eyebrow reveal">Our Portfolio</div>
+
+      <h2 class="t-display t-display--xl reveal d1">
+        All <em>Projects</em>
+      </h2>
+
+      <p class="t-body reveal d2" style="max-width:520px;margin:16px auto 0;">
+        Thoughtfully planned projects that cater to a variety of needs — from dream homes to thriving business spaces.
+      </p>
+
+      <div class="t-line t-line--center"></div>
+
+    </div>
+
+  </div>    
+
+    <div class="filter-tabs reveal" data-filter-group>
+      <button class="btn btn-ghost active" data-filter-btn="all">All Projects</button>
+      <button class="btn btn-ghost" data-filter-btn="residential">Residential</button>
+      <button class="btn btn-ghost" data-filter-btn="commercial">Commercial</button>
+      <button class="btn btn-ghost" data-filter-btn="plotting">Plotting</button>
+    </div>
+
+    <div class="proj-grid proj-grid--feat" id="proj-grid">
+
+      <article class="proj-card reveal" data-filter-item="plotting" style="grid-column:span 2">
+        <div class="proj-card__img" style="height:530px"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&q=85&auto=format&fit=crop" alt="Ozone Hills" loading="lazy"/></div>
+        <div class="proj-card__overlay"></div><span class="proj-card__badge badge-ongoing">Ongoing</span>
+        <div class="proj-card__body"><div class="proj-card__loc">📍 Nashik, Maharashtra</div><h3 class="proj-card__name">Ozone Hills</h3><p class="proj-card__desc">A gated community farm villa plotting project where security and beauty have equal importance. Nature thy neighbor — the doors to luxury will only open for you.</p><a href="contact.html" class="proj-card__btn">Enquire Now →</a></div>
+        <div class="proj-card__accent"></div>
+      </article>
+
+      <article class="proj-card reveal d1" data-filter-item="residential">
+        <div class="proj-card__img"><img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=800&q=85&auto=format&fit=crop" alt="Urban Residency" loading="lazy"/></div>
+        <div class="proj-card__overlay"></div><span class="proj-card__badge badge-complete">Completed</span>
+        <div class="proj-card__body"><div class="proj-card__loc">📍 Gangapur Road, Nashik</div><h3 class="proj-card__name">Urban Residency</h3><p class="proj-card__desc">Premium 2 & 3 BHK apartments with world-class amenities, landscaped gardens, and a full clubhouse facility.</p><a href="contact.html" class="proj-card__btn">View Details →</a></div>
+        <div class="proj-card__accent"></div>
+      </article>
+
+      <article class="proj-card reveal d2" data-filter-item="commercial">
+        <div class="proj-card__img"><img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=85&auto=format&fit=crop" alt="Vista Business Park" loading="lazy"/></div>
+        <div class="proj-card__overlay"></div><span class="proj-card__badge badge-complete">Completed</span>
+        <div class="proj-card__body"><div class="proj-card__loc">📍 College Road, Nashik</div><h3 class="proj-card__name">Vista Business Park</h3><p class="proj-card__desc">Contemporary commercial complex offering flexible office spaces, retail units, and structured parking for modern businesses.</p><a href="contact.html" class="proj-card__btn">View Details →</a></div>
+        <div class="proj-card__accent"></div>
+      </article>
+
+      <article class="proj-card reveal" data-filter-item="plotting">
+        <div class="proj-card__img"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=85&auto=format&fit=crop" alt="Highland Greens" loading="lazy"/></div>
+        <div class="proj-card__overlay"></div><span class="proj-card__badge badge-upcoming">Upcoming</span>
+        <div class="proj-card__body"><div class="proj-card__loc">📍 Sinnar Road, Nashik</div><h3 class="proj-card__name">Highland Greens</h3><p class="proj-card__desc">Exclusive residential plots surrounded by lush green hills — your canvas for building the home of your dreams.</p><a href="contact.html" class="proj-card__btn">Register Interest →</a></div>
+        <div class="proj-card__accent"></div>
+      </article>
+
+      <article class="proj-card reveal d1" data-filter-item="residential">
+        <div class="proj-card__img"><img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=85&auto=format&fit=crop" alt="Meadow Villas" loading="lazy"/></div>
+        <div class="proj-card__overlay"></div><span class="proj-card__badge badge-ongoing">Ongoing</span>
+        <div class="proj-card__body"><div class="proj-card__loc">📍 Panchavati, Nashik</div><h3 class="proj-card__name">Meadow Villas</h3><p class="proj-card__desc">Independent 4 BHK villas with private gardens — a sanctuary of luxury in the heart of Nashik's premier locality.</p><a href="contact.html" class="proj-card__btn">Enquire Now →</a></div>
+        <div class="proj-card__accent"></div>
+      </article>
+
+      <article class="proj-card reveal d2" data-filter-item="commercial">
+        <div class="proj-card__img"><img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=85&auto=format&fit=crop" alt="Skyline Square" loading="lazy"/></div>
+        <div class="proj-card__overlay"></div><span class="proj-card__badge badge-upcoming">Upcoming</span>
+        <div class="proj-card__body"><div class="proj-card__loc">📍 Mumbai Naka, Nashik</div><h3 class="proj-card__name">Skyline Square</h3><p class="proj-card__desc">Landmark mixed-use development with premium retail, grade-A offices, and dining — redefining Nashik's commercial skyline.</p><a href="contact.html" class="proj-card__btn">Register Interest →</a></div>
+        <div class="proj-card__accent"></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section--navy"><div class="stats-strip"><div class="stat-cell reveal"><div class="stat-cell__num"><span data-count="50" data-suffix="+">50+</span></div><div class="stat-cell__lbl">Projects</div></div><div class="stat-cell reveal d1"><div class="stat-cell__num"><span data-count="5000" data-suffix="+">5000+</span></div><div class="stat-cell__lbl">Families</div></div><div class="stat-cell reveal d2"><div class="stat-cell__num"><span data-count="10" data-suffix="M+">10M+</span></div><div class="stat-cell__lbl">Sq.Ft Developed</div></div><div class="stat-cell reveal d3"><div class="stat-cell__num"><span data-count="25" data-suffix="+">25+</span></div><div class="stat-cell__lbl">Years</div></div></div></section>
+<footer class="footer">
+  <div class="footer-logo-area">
+    <img src="assets/wankhede-logo.png" alt="Wankhede Groups"
+         onerror="this.style.display='none';this.nextElementSibling.style.display='block'"/>
+    <div class="footer-brand-fallback" style="display:none">WANKHEDE <b>GROUPS</b></div>
+    <div class="footer-tag">Crafting Property Solutions · Est. 1999 · Nashik, Maharashtra</div>
+  </div>
+  <div class="footer-cols">
+    <div class="fcol">
+      <div class="fcol-title">Apartments</div>
+      <a href="projects.html">Ozone Hills</a>
+      <a href="projects.html">Urban Residency</a>
+      <a href="projects.html">Skyline Square</a>
+      <a href="projects.html">Highland Greens</a>
+      <a href="projects.html">The Meadows</a>
+    </div>
+    <div class="fcol">
+      <div class="fcol-title">Villas</div>
+      <a href="projects.html">Meadow Villas</a>
+      <a href="projects.html">Ozone Farm Villas</a>
+      <a href="projects.html">Vista Residences</a>
+      <a href="projects.html">Greens Estate</a>
+    </div>
+    <div class="fcol">
+      <div class="fcol-title">Navigate</div>
+      <a href="about.html">About Us</a>
+      <a href="projects.html">Communities</a>
+      <a href="properties.html">Properties</a>
+      <a href="media.html">Gallery</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="fcol">
+      <div class="fcol-title">Contact</div>
+      <span>📍 Vaishnaavi Developers, Nashik – 422001</span>
+      <a href="tel:+919999999999">📞 +91 99999 99999</a>
+      <a href="mailto:info@wankhedegroups.com">✉ info@wankhedegroups.com</a>
+      <span>🕐 Mon – Sat: 9 AM – 7 PM</span>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-bottom-text">© 2025 Wankhede Groups. A Venture of Vaishnaavi Developers. All rights reserved.</span>
+    <div class="footer-social">
+      <a href="#" aria-label="Facebook">f</a>
+      <a href="#" aria-label="Instagram">ig</a>
+      <a href="#" aria-label="LinkedIn">in</a>
+      <a href="#" aria-label="YouTube">yt</a>
+    </div>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+</body></html>
